@@ -1,0 +1,48 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #eee;
+}
+
+.calc {
+    display: grid;
+    grid-template-columns: repeat(4, 70px);
+    gap: 8px;
+}
+
+/* Pantalla */
+.pantalla {
+    grid-column: span 4;
+    height: 60px;
+    font-size: 20px;
+    text-align: right;
+    padding: 10px;
+}
+
+/* Botones */
+button {
+    height: 60px;
+    font-size: 18px;
+    border: 1px solid #aaa;
+    background: white;
+}
+
+/* Operadores */
+.op {
+    background: orange;
+    color: white;
+}
+
+/* Igual ocupa 2 filas */
+.igual {
+    grid-row: span 2;
+    background: orange;
+    color: white;
+}
+
+/* Cero ocupa 2 columnas */
+.cero {
+    grid-column: span 2;
+}
